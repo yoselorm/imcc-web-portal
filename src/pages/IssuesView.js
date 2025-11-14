@@ -43,11 +43,11 @@ const IssuesView = ({ issues, handleViewIssue }) => {
                 }`}
               >
                 {filter.label}
-                <span className={`px-2 py-0.5 rounded-full text-xs font-bold ${
+                {/* <span className={`px-2 py-0.5 rounded-full text-xs font-bold ${
                   issueFilter === filter.id ? 'bg-white/20 text-white' : 'bg-gray-200 text-gray-600'
                 }`}>
                   {filter.count}
-                </span>
+                </span> */}
               </button>
             ))}
           </div>
